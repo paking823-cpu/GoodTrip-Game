@@ -2,7 +2,7 @@
 
 You are a wizard in a painted dream world. Explore the land, find mushrooms, and keep the power each one gives you. Play alone or with friends.
 
-**[Download Good Trip 0.15 for Windows](https://github.com/paking823-cpu/GoodTrip-Game/releases/download/v0.15/GoodTrip-0.15-Windows.zip)**
+**[Download Good Trip 0.20 for Windows](https://github.com/paking823-cpu/GoodTrip-Game/releases/download/v0.20/GoodTrip-0.20-Windows.zip)**
 
 ![Walking through the Greenway](walking.png)
 ![The map](map.png)
@@ -19,7 +19,7 @@ You are a wizard in a painted dream world. Explore the land, find mushrooms, and
 - One player presses **Esc** and picks **Let friends join**. The others pick **Join a friend** and type the number shown. With Tailscale, type the host's Tailscale number, which starts with 100.
 
 ## Please know
-- This is an early version: about the first fifth of Chapter One. Something may break.
+- This is an early version: the first part of Chapter One, 7 of its 24 places. Something may break.
 - **Strong moving colours, bending pictures and some quick spots of light.** If flickering light is a problem for you, please do not play.
 - The mushrooms are make-believe. Never eat wild mushrooms.
 
