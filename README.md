@@ -19,7 +19,7 @@ You are a wizard in a painted dream world. Explore the land, find mushrooms, and
 - One player presses **Esc** and picks **Let friends join**. The others pick **Join a friend** and type the number shown. With Tailscale, type the host's Tailscale number, which starts with 100.
 
 ## Please know
-- This is an early version: the first part of Chapter One, 24 of its 24 places. Something may break.
+- This is an early version: the whole land of Chapter One stands, 24 of its 24 places. The story is not in it yet. Something may break.
 - **Strong moving colours, bending pictures and some quick spots of light.** If flickering light is a problem for you, please do not play.
 - The mushrooms are make-believe. Never eat wild mushrooms.
 
