@@ -2,7 +2,7 @@
 
 You are a wizard in a painted dream world. Explore the land, find mushrooms, and keep the power each one gives you. Play alone or with friends.
 
-**[Download Good Trip 0.52 for Windows](https://github.com/paking823-cpu/GoodTrip-Game/releases/download/v0.52/GoodTrip-0.52-Windows.zip)**
+**[Download Good Trip 0.53 for Windows](https://github.com/paking823-cpu/GoodTrip-Game/releases/download/v0.53/GoodTrip-0.53-Windows.zip)**
 
 ![Walking through the Greenway](walking.png)
 ![The map](map.png)
